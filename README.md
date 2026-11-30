@@ -1,7 +1,7 @@
 # Hi, I’m @Christian Dennis
 
 I like writing code that ends up in front of people
-#### Most of my commits will be scattered across here, my org accounts, and other platforms 
+#### Most of my commits and work will be scattered across here, my org accounts, and other platforms 
 ---
 
 <details>
