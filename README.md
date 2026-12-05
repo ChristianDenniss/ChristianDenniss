@@ -30,7 +30,7 @@ I like writing code that ends up in front of people
 
 ### I’m looking to expand my knowledge into:
 - **Languages**: Golang (further), Rust, C++ i took an intro course, Kotlin (and any other languages depending on project needs!)  
-- **Areas**: AI security for enterprise use, graphQL, cybersecurity, database and backend optimization, distributed systems, Kubernetes, AWS hosting, andall around end-to-end software delivery  
+- **Areas**: Load balancing, low level programming, AI security for enterprise, graphQL, cybsec, database and backend optimization strategies, distributed systems, Kubernetes, AWS, all around end-to-end software delivery  
 - **Focus**: Ship fast with gen-AI while still understanding the code and PR's I push, Deepen project collaboration to push software with REAL impact and users.
 
 ---
