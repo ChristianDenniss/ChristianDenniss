@@ -3,7 +3,7 @@
 I like writing code that ends up in front of people
 #### Most of my commits and work will be scattered across here, my org accounts, and other platforms 
 ---
-
+Worked: A10, TrojAI, Red Thread Innovations, GNB, FullFrame Freelance
 <details>
   <summary><b>Technical Experience and Skills From Past Projects</b></summary>
 
