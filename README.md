@@ -29,8 +29,8 @@ Worked: A10, TrojAI, Red Thread Innovations, GNB, FullFrame Freelance
 ---
 
 ### I’m looking to expand my knowledge into:
-- **Languages**: Golang (further), Rust, C++ i took an intro course, Kotlin (and any other languages depending on project needs!)  
-- **Areas**: distributed systems, sharding, Load balancing, low level programming, AI security for enterprise, graphQL, cybsec, database and backend optimization strategies, Kubernetes, AWS, all around end-to-end software delivery  
+- **Languages**: Golang (further), Rust, C++ i took an intro course, Kotlin and any other languages depending on project needs! 
+- **Areas**: Func programming, distributed systems, sharding, Load balancing, low level programming, AI security for enterprise, graphQL, cybsec, database and backend optimization strategies, Kubernetes, AWS, all around end-to-end software delivery  
 - **Focus**: Ship fast with gen-AI while still understanding the code and PR's I push, Deepen project collaboration to push software with REAL impact and users.
 
 ---
